@@ -29,7 +29,7 @@ export default function Login() {
     <div className="auth">
       <div className="auth-hero">
         <span className="orb a" /><span className="orb b" /><span className="orb c" />
-        <div className="brand"><div className="brand-mark">E</div><span>EventPass</span></div>
+        <div className="brand"><div className="brand-mark">E</div><span>Event.Pass</span></div>
         <div>
           <h2>Check in every guest in seconds.</h2>
           <ul>
